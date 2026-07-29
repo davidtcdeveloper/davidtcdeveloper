@@ -2,7 +2,7 @@ I write Android Apps and some other random things. More about me:
 
 ✍️ I write articles about Mobile, AI and software engineering in general on my [Substack](https://substack.com/@davidtiago).
   
-👋 Check out my [Hello World](https://substack.com/home/post/p-189132003) post.
+👋 Check out my [deep dive into Language Models context](https://davidtiago.substack.com/p/when-we-drive-the-attention) or my [Hello World](https://substack.com/home/post/p-189132003) posts.
   
 🦋 I do post some updates on [Bluesky](https://bsky.app/profile/davidtiagocon.bsky.social).
 
